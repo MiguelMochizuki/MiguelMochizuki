@@ -28,7 +28,7 @@
 
 ### Research and work
 
-- Surgical gauze tracking at ARIA/Dhauz: occlusion-driven identity swaps and track fragmentation in multi-object tracking. Improved four SORT-family trackers on public uniform-appearance MOT benchmarks by several HOTA points, with consistent IDF1 gains on a held-out test set using identical detections.
+- Computer vision for surgical safety at ARIA/Dhauz: multi-object tracking research for clinical environments, evaluated on public benchmarks with identical detections.
 - Breast-lesion RAG with UPenn: how ground-truth construction shapes retrieval scores, evidence-aware evaluation protocol (arXiv preprint).
 - CLIP team classifier: 95% accuracy across 15+ teams on occluded footage, +60% over HSV baselines.
 - Siamese network with triplet loss for audio embeddings: 90%+ F1 on 5,000+ samples, cutting manual tagging by ~70%.
